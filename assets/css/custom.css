@@ -1,0 +1,278 @@
+/*
+Custom CSS for TemplateMo 561 Purple Buzz
+
+https://templatemo.com/tm-561-purple-buzz
+
+*/
+@keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes fadeInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        /* Profile Image Styling */
+        .profile-container {
+            position: relative;
+            animation: fadeInRight 1s ease-out;
+        }
+        
+        .profile-image {
+            animation: float 3s ease-in-out infinite;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+            border: 5px solid #fff;
+        }
+        
+        .profile-image:hover {
+            animation: pulse 1s ease-in-out infinite;
+            box-shadow: 0 15px 50px rgba(13, 110, 253, 0.3);
+        }
+        
+        /* Decorative Elements */
+        .profile-container::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            z-index: -1;
+            opacity: 0.2;
+            animation: pulse 2s ease-in-out infinite;
+        }
+        
+        .profile-container::after {
+            content: '';
+            position: absolute;
+            bottom: -30px;
+            left: -30px;
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            border-radius: 50%;
+            z-index: -1;
+            opacity: 0.2;
+            animation: float 4s ease-in-out infinite;
+        }
+        
+        /* Text Content Animation */
+        .content-animate {
+            animation: fadeInLeft 1s ease-out;
+        }
+        
+        /* Skills Card Styling */
+        .skill-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 15px;
+            padding: 30px;
+            color: white;
+            transition: all 0.3s ease;
+            animation: fadeInUp 1s ease-out;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .skill-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4);
+        }
+        
+        .skill-card:nth-child(2) {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            animation-delay: 0.2s;
+        }
+        
+        .skill-card:nth-child(2):hover {
+            box-shadow: 0 15px 40px rgba(240, 147, 251, 0.4);
+        }
+        
+        .skill-card h3 {
+            color: white;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+        
+        .skill-card ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .skill-card ul li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .skill-card ul li:last-child {
+            border-bottom: none;
+        }
+        
+        .skill-card ul li:hover {
+            padding-left: 10px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+        
+        /* Banner Section Enhancement */
+        .banner-section {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .banner-section::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(102, 126, 234, 0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        
+        /* Typography Enhancement */
+        .about-title {
+            font-size: 3rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+        
+        /* Section Title */
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 40px;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60%;
+            height: 4px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 2px;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .about-title {
+                font-size: 2rem;
+            }
+            
+            .profile-container::before,
+            .profile-container::after {
+                display: none;
+            }
+        }
+
+/* Buttons and CTA */
+.cta-btn {
+    padding: 10px 20px;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: linear-gradient(90deg, #4e54c8 0%, #8f94fb 100%);
+    border: none;
+}
+
+.btn-outline-primary {
+    border: 2px solid rgba(78,84,200,0.15);
+    color: #4e54c8;
+}
+
+.btn-outline-primary:hover {
+    background: rgba(78,84,200,0.06);
+}
+
+/* Social Links near profile */
+.social-links i {
+    color: #333;
+    transition: color 0.2s, transform 0.2s;
+}
+.social-links a:hover i {
+    color: #667eea;
+    transform: translateY(-3px);
+}
+
+/* Stat cards */
+.stat-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 6px 24px rgba(96, 110, 234, 0.08);
+}
+.stat-value {
+    color: #333;
+    font-weight: 700;
+}
+.stat-label {
+    color: #777;
+}
+
+/* Navbar polish */
+#main_nav {
+    transition: box-shadow 0.2s ease, background 0.2s ease;
+}
+#main_nav.shadow {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* Footer small tweak */
+footer .bg-primary {
+    background: linear-gradient(90deg, #4e54c8 0%, #8f94fb 100%);
+}
+
+@media (max-width: 576px) {
+    .stat-value { font-size: 1.4rem; }
+}
+

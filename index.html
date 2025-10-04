@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Matthew Albo — Portfolio</title>
+
+    <!-- CSS -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/boxicon.min.css" rel="stylesheet">
+    <link href="assets/css/templatemo.css" rel="stylesheet">
+    <link href="assets/css/custom.css" rel="stylesheet">
+    <link href="assets/css/site.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <nav id="main_nav" class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><strong>Matthew</strong><span class="text-muted"> · Portfolio</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link btn cta-small ms-3" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                    <li class="nav-item"><a class="nav-link " href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero (with background image) -->
+    <header class="hero bg-image">
+        <div class="container">
+            <div class="hero-grid">
+                <!-- Left: text -->
+                <div class="hero-card">
+                    <h1 class="h-title reveal">Hi, I'm Matthew</h1>
+                    <p class="h-lead reveal">I'm a Computer Science student building responsive websites and web apps with a focus on usability and clean code. I take ideas from concept to production.</p>
+
+                    <div class="cta-row reveal">
+                        <a class="btn btn-primary" href="about.html">know more</a>
+                        <a class="btn btn-outline" href="resume.html">View Resume</a>
+                    </div>
+
+                    
+                </div>
+
+                <!-- Right: image -->
+                <div class="hero-image reveal">
+                    <img src="assets/img/e.jpg" alt="Profile photo" class="profile-photo">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Featured / Intro -->
+    
+
+    <!-- Gallery -->
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center">Gallery</h2>
+            <div class="gallery-row mt-4">
+                <div class="gallery-card">
+                    <a href="assets/img/c.jpg" data-fslightbox="gallery">
+                        <img src="assets/img/c.jpg" alt="Chill & Unwind">
+                    </a>
+                    <div class="gallery-overlay">
+                        <h4>Chill & Unwind</h4>
+                        <a href="assets/img/img3.png" data-fslightbox="gallery" class="view-btn">Open</a>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <a href="assets/img/b.jpg" data-fslightbox="gallery">
+                        <img src="assets/img/b.jpg" alt="Nature">
+                    </a>
+                    <div class="gallery-overlay">
+                        <h4>Nature</h4>
+                        <a href="assets/img/pic2.png" data-fslightbox="gallery" class="view-btn">Open</a>
+                    </div>
+                </div>
+
+                <div class="gallery-card">
+                    <a href="assets/img/d.jpg" data-fslightbox="gallery">
+                        <img src="assets/img/d.jpg" alt="The Beauty Of Sea">
+                    </a>
+                    <div class="gallery-overlay">
+                        <h4>The Beauty Of Sea</h4>
+                        <a href="assets/img/pic1.png" data-fslightbox="gallery" class="view-btn">Open</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Contact CTA -->
+    <section class="section bg-white">
+        <div class="container text-center">
+            <h3>Let's build something</h3>
+            <p class="text-muted">I'm available for internships projects. If you have an idea, let's discuss it.</p>
+            <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Matthew Albo — All rights reserved.</p>
+            <p class="text-white">Designed with care • Richard Foreman. <a class="text-white" href="https://fct.co/purple-buzz-css-template-based-on-bootstrap-5/" target="_blank">TemplateMo</a></p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/fslightbox.js"></script>
+    <script src="assets/js/isotope.pkgd.js"></script>
+    <script src="assets/js/templatemo.js"></script>
+    <script src="assets/js/custom.js"></script>
+
+    <script>
+        // small JS: year, sticky navbar, reveal, fslightbox init
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        (function(){
+            const reveals = document.querySelectorAll('.reveal');
+
+            if('IntersectionObserver' in window){
+                const io = new IntersectionObserver((entries)=>{
+                    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in-view'); io.unobserve(e.target); } });
+                },{threshold:0.12});
+                reveals.forEach(r=>io.observe(r));
+            } else { reveals.forEach(r=>r.classList.add('in-view')); }
+
+            if(typeof window.fsLightbox === 'function') try{ fsLightbox.run(); } catch(e){}
+        })();
+    </script>
+
+</body>
+
+</html>
